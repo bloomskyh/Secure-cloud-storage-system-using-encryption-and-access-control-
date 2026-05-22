@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Share File</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div style="display:flex; justify-content:center; align-items:center; height:100vh;">
+
+    <div class="card" style="width:400px; text-align:center;">
+
+        <h2>🔗 Share File</h2>
+
+        <p>Copy this link and send to others:</p>
+
+        <input type="text" value="{{ link }}" id="shareLink" readonly style="width:90%;"><br><br>
+
+        <p><b>OTP:</b> {{ otp }}</p>
+        <p style="color:red;">Share this OTP securely!</p>
+
+        <button onclick="copyLink()">Copy Link</button>
+
+    </div>
+
+</div>
+
+<script>
+function copyLink() {
+    let copyText = document.getElementById("shareLink");
+    copyText.select();
+    document.execCommand("copy");
+    alert("Link copied!");
+}
+</script>
+
+</body>
+</html>

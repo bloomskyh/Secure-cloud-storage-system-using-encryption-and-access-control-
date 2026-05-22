@@ -1,0 +1,91 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #0f172a;
+    color: #e2e8f0;
+}
+
+.container {
+    margin-left: 220px;
+    padding: 30px;
+}
+
+/* Sidebar */
+.sidebar {
+    position: fixed;
+    width: 200px;
+    height: 100%;
+    background: #020617;
+    padding: 20px;
+}
+
+.sidebar h2 {
+    color: #38bdf8;
+    font-size: 18px;
+}
+
+.sidebar a {
+    display: block;
+    color: #94a3b8;
+    padding: 10px;
+    margin: 5px 0;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.sidebar a:hover {
+    background: #1e293b;
+    color: white;
+}
+
+/* Card */
+.card {
+    background: #020617;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* Inputs */
+input, select {
+    width: 250px;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #334155;
+    background: #020617;
+    color: white;
+}
+
+/* Button */
+button {
+    background: #2563eb;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid #334155;
+}
+
+th {
+    text-align: left;
+    color: #94a3b8;
+}
+
+a {
+    color: #38bdf8;
+}

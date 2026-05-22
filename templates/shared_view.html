@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shared File</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div style="display:flex; justify-content:center; align-items:center; height:100vh;">
+
+    <div class="card" style="width:400px; text-align:center;">
+
+        <h2>📄 Shared File</h2>
+
+        <p>{{ filename }}</p>
+
+        <a href="/download/{{ file_id }}">
+            <button>⬇ Download File</button>
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>
